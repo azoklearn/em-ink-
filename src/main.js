@@ -687,14 +687,19 @@ function setupAtmosphereVideo() {
   });
 
   // pause quand hors viewport (économie batterie + perf)
+  const tryPlay = () => {
+    video.play()
+      .then(() => setPlayingUI(true))
+      .catch(() => setPlayingUI(false));   // iOS Low Power → on laisse l'utilisateur tap
+  };
   ScrollTrigger.create({
     trigger: video,
     start: 'top bottom',
     end: 'bottom top',
-    onEnter:    () => { video.play().then(() => setPlayingUI(true)).catch(() => {}); },
-    onLeave:    () => { video.pause(); setPlayingUI(false); },
-    onEnterBack:() => { video.play().then(() => setPlayingUI(true)).catch(() => {}); },
-    onLeaveBack:() => { video.pause(); setPlayingUI(false); }
+    onEnter:     tryPlay,
+    onLeave:     () => { video.pause(); setPlayingUI(false); },
+    onEnterBack: tryPlay,
+    onLeaveBack: () => { video.pause(); setPlayingUI(false); }
   });
 
   // suivre les changements natifs (clic clavier, etc.)
