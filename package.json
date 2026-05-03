@@ -1,0 +1,19 @@
+{
+  "name": "em-ink-tattoo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Maison Em Ink — Elodie Masson, Fine Line Tattoo Artist, Limoges",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.14"
+  }
+}

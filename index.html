@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FCFBF8" />
+    <meta name="color-scheme" content="light only" />
+    <title>Elodie Masson — Maison Em Ink · Fine Line Tattoo Artist · Limoges</title>
+    <meta name="description" content="Elodie Masson — tatoueuse fine line à Limoges. Tatouages délicats, beauté semi-permanente, piercing. Une pratique du trait, pensée comme une discipline." />
+    <meta property="og:title" content="Elodie Masson — Maison Em Ink" />
+    <meta property="og:description" content="Atelier de tatouage fine line à Limoges. Une pratique du trait, pensée comme une discipline." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Italiana&family=Tenor+Sans&display=swap"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <!-- ╔══════════════════════════════════════════ LOADER ═════════════════════════════════════╗ -->
+    <div class="loader" data-loader>
+      <div class="loader__rule loader__rule--top"></div>
+      <div class="loader__rule loader__rule--bottom"></div>
+
+      <div class="loader__top">
+        <span class="meta">Maison Em Ink</span>
+        <span class="meta">Vol. I — MMXXVI</span>
+      </div>
+
+      <div class="loader__center">
+        <span class="loader__mark" aria-hidden="true">
+          <span class="loader__mark-letter">E</span>
+          <span class="loader__mark-amp">·</span>
+          <span class="loader__mark-letter">M</span>
+        </span>
+        <span class="loader__title">Elodie Masson</span>
+      </div>
+
+      <div class="loader__bottom">
+        <span class="meta">Patientez — l'atelier s'éveille</span>
+        <span class="loader__counter">
+          <span data-count>00</span><span class="loader__slash">/</span><span>100</span>
+        </span>
+      </div>
+
+      <div class="loader__progress" aria-hidden="true">
+        <div class="loader__progress-fill" data-progress></div>
+      </div>
+    </div>
+
+    <!-- ╔══════════════════════════════════════════ CURSOR ═════════════════════════════════════╗ -->
+    <div class="cursor" aria-hidden="true">
+      <div class="cursor__dot" data-cursor-dot></div>
+      <div class="cursor__ring" data-cursor-ring>
+        <span class="cursor__label" data-cursor-label></span>
+      </div>
+    </div>
+
+    <!-- ╔══════════════════════════════════════════ TOP BAR ════════════════════════════════════╗ -->
+    <header class="topbar" data-topbar>
+      <div class="topbar__inner">
+        <a class="topbar__brand" href="#hero" data-hover="Em Ink">
+          <span class="topbar__brand-glyph">E·M</span>
+          <span class="topbar__brand-name">Maison&nbsp;Em&nbsp;Ink</span>
+        </a>
+
+        <nav class="topbar__nav" aria-label="Navigation principale">
+          <a href="#atelier" data-nav>I — Atelier</a>
+          <a href="#galerie" data-nav>II — Galerie</a>
+          <a href="#prestations" data-nav>III — Prestations</a>
+          <a href="#informations" data-nav>IV — Informations</a>
+          <a href="#reservation" data-nav>V — Réservation</a>
+        </nav>
+
+        <a
+          class="topbar__cta"
+          href="https://planity.com/em-ink-tatoo-87000-limoges"
+          target="_blank"
+          rel="noopener"
+          data-magnetic
+          data-cursor="Réserver"
+        >
+          <span class="topbar__cta-line"></span>
+          <span>Prendre rendez-vous</span>
+          <span class="topbar__cta-arrow">→</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ╔════════════════════════════════════════ HERO ═════════════════════════════════════╗ -->
+      <section id="hero" class="hero">
+        <div class="hero__frame">
+          <span class="hero__corner hero__corner--tl"></span>
+          <span class="hero__corner hero__corner--tr"></span>
+          <span class="hero__corner hero__corner--bl"></span>
+          <span class="hero__corner hero__corner--br"></span>
+        </div>
+
+        <div class="hero__meta hero__meta--left">
+          <span class="meta meta--vertical">Atelier privé · Sur rendez-vous</span>
+        </div>
+        <div class="hero__meta hero__meta--right">
+          <span class="meta meta--vertical">87000 — Limoges, FR · 45.83° N</span>
+        </div>
+
+        <div class="hero__top">
+          <span class="meta meta--dot">●</span>
+          <span class="meta">N° 001</span>
+          <span class="meta meta--dot">●</span>
+          <span class="meta">Fine&nbsp;Line · Healed · Beauté&nbsp;semi-permanente</span>
+          <span class="meta meta--dot">●</span>
+          <span class="meta">Établie en 2018</span>
+        </div>
+
+        <div class="hero__stage">
+          <div class="hero__text">
+            <p class="hero__eyebrow">
+              <span class="hero__eyebrow-line"></span>
+              <span data-reveal-stagger>Tatoueuse · Limoges, France</span>
+            </p>
+
+            <h1 class="hero__title" aria-label="Elodie Masson">
+              <span class="hero__title-row">
+                <span data-split="word" class="hero__title-word">Elodie</span>
+              </span>
+              <span class="hero__title-row hero__title-row--em">
+                <span class="hero__title-rule"></span>
+                <em data-split="word" class="hero__title-word hero__title-word--italic">&amp;</em>
+                <span class="hero__title-rule"></span>
+              </span>
+              <span class="hero__title-row">
+                <span data-split="word" class="hero__title-word">Masson</span>
+              </span>
+            </h1>
+
+            <p class="hero__subtitle">
+              <span data-reveal>Fine&nbsp;Line Tattoo Artist</span>
+              <span class="hero__subtitle-sep" aria-hidden="true">—</span>
+              <span data-reveal>Une pratique du trait</span>
+            </p>
+          </div>
+
+          <figure class="hero__media" data-hero-media>
+            <span class="hero__media-tag meta">Fig. I · Méduses</span>
+
+            <div class="hero__media-frame">
+              <span class="hero__media-corner hero__media-corner--tl"></span>
+              <span class="hero__media-corner hero__media-corner--tr"></span>
+              <span class="hero__media-corner hero__media-corner--bl"></span>
+              <span class="hero__media-corner hero__media-corner--br"></span>
+
+              <div class="hero__media-mask">
+                <img
+                  class="hero__media-img"
+                  src="/tattoo-04.jpg"
+                  alt="Méduses fine line — composition sur cuisse, par Em Ink"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+
+              <span class="hero__media-grain" aria-hidden="true"></span>
+            </div>
+
+            <div class="hero__media-row">
+              <div class="hero__media-second">
+                <div class="hero__media-second-frame">
+                  <img
+                    class="hero__media-img"
+                    src="/tattoo-09.jpg"
+                    alt="Liane fine line — bras, par Em Ink"
+                    loading="eager"
+                    decoding="async"
+                  />
+                </div>
+                <span class="meta hero__media-second-tag">Fig. II · Atelier</span>
+              </div>
+
+              <figcaption class="hero__media-caption">
+                <span class="meta">Atelier · Limoges</span>
+                <span class="hero__media-title"><em>Méduses</em> · fine line</span>
+                <span class="meta">Encre · MMXXVI</span>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__quote">
+            <span class="meta">— Note d'atelier</span>
+            <p>« La lenteur d'une seule ligne. <em>Une encre, une intention.</em> »</p>
+          </div>
+
+          <a class="hero__scroll" href="#atelier" data-magnetic>
+            <span class="meta">Faire défiler</span>
+            <span class="hero__scroll-line"></span>
+            <span class="hero__scroll-arrow" aria-hidden="true">↓</span>
+          </a>
+
+          <div class="hero__index">
+            <span class="meta">I / V</span>
+            <span class="meta meta--small">Ouverture</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔════════════════════════════════════════ MARQUEE ══════════════════════════════════╗ -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track" data-marquee>
+          <span>Fine&nbsp;Line</span><span class="marquee__sep">✦</span>
+          <span>Florales</span><span class="marquee__sep">✦</span>
+          <span>Mandalas</span><span class="marquee__sep">✦</span>
+          <span>Chevaux</span><span class="marquee__sep">✦</span>
+          <span>Dragons</span><span class="marquee__sep">✦</span>
+          <span>Sourcils</span><span class="marquee__sep">✦</span>
+          <span>Candy&nbsp;Lips</span><span class="marquee__sep">✦</span>
+          <span>Taches&nbsp;de&nbsp;rousseur</span><span class="marquee__sep">✦</span>
+          <span>Détatouage</span><span class="marquee__sep">✦</span>
+          <span>Piercing</span><span class="marquee__sep">✦</span>
+          <span>Fine&nbsp;Line</span><span class="marquee__sep">✦</span>
+          <span>Florales</span><span class="marquee__sep">✦</span>
+          <span>Mandalas</span><span class="marquee__sep">✦</span>
+          <span>Chevaux</span><span class="marquee__sep">✦</span>
+          <span>Dragons</span><span class="marquee__sep">✦</span>
+          <span>Sourcils</span><span class="marquee__sep">✦</span>
+          <span>Candy&nbsp;Lips</span><span class="marquee__sep">✦</span>
+          <span>Taches&nbsp;de&nbsp;rousseur</span><span class="marquee__sep">✦</span>
+          <span>Détatouage</span><span class="marquee__sep">✦</span>
+          <span>Piercing</span><span class="marquee__sep">✦</span>
+        </div>
+      </div>
+
+      <!-- ╔════════════════════════════════════════ ATELIER ══════════════════════════════════╗ -->
+      <section id="atelier" class="atelier section">
+        <header class="section__head">
+          <span class="section__index">Chapitre I</span>
+          <span class="section__title-meta">Atelier</span>
+        </header>
+
+        <div class="atelier__grid">
+          <aside class="atelier__aside">
+            <span class="meta">Lecture · 2 min</span>
+            <span class="meta">Mise à jour MMXXVI</span>
+            <span class="meta">Auteur · E. Masson</span>
+          </aside>
+
+          <div class="atelier__lead">
+            <h2 class="display display--lead">
+              <span data-reveal-line>« Tatouer, ce n'est pas marquer.</span>
+              <span data-reveal-line><em>C'est écouter une peau,</em></span>
+              <span data-reveal-line>puis y dessiner un silence. »</span>
+            </h2>
+          </div>
+
+          <figure class="atelier__moodboard">
+            <div class="moodboard-frame moodboard-frame--tall">
+              <span class="moodboard-frame__corner moodboard-frame__corner--tl"></span>
+              <span class="moodboard-frame__corner moodboard-frame__corner--br"></span>
+              <img
+                src="/tattoo-01.jpg"
+                alt="Lys fine line — épaule"
+                loading="lazy"
+              />
+              <span class="moodboard-frame__tag meta">Études · I</span>
+            </div>
+
+            <div class="moodboard-frame moodboard-frame--small">
+              <span class="moodboard-frame__corner moodboard-frame__corner--tl"></span>
+              <span class="moodboard-frame__corner moodboard-frame__corner--br"></span>
+              <img
+                src="/tattoo-10.jpg"
+                alt="Equus — deux chevaux fine line, bras"
+                loading="lazy"
+              />
+              <span class="moodboard-frame__tag meta">Études · II</span>
+            </div>
+
+            <figcaption class="atelier__moodboard-caption">
+              <span class="meta">Planche d'atelier — Limoges</span>
+              <span class="atelier__moodboard-title"><em>Études</em> · MMXXVI</span>
+              <span class="meta">Argentique · Lumière naturelle</span>
+            </figcaption>
+          </figure>
+
+          <div class="atelier__body">
+            <p data-reveal-line>
+              Elodie Masson pratique le tatouage <em>fine&nbsp;line</em> depuis 2018, dans un atelier
+              feutré du centre de Limoges. Sa signature&nbsp;: un trait précis, déposé sans
+              hésitation, presque chirurgical, au service d'images douces&nbsp;— florales,
+              équines, mythologiques.
+            </p>
+            <p data-reveal-line>
+              Chaque rendez-vous commence par une consultation lente. Le motif est dessiné à
+              la main, ajusté au corps, puis transposé. Rien n'est précipité. Tout est mesuré.
+            </p>
+            <p data-reveal-line>
+              L'atelier propose également une <em>beauté semi-permanente</em> de précision —
+              sourcils tracés au poil, candy&nbsp;lips, taches de rousseur — ainsi qu'un service
+              de détatouage et de piercing.
+            </p>
+          </div>
+
+          <div class="atelier__signature">
+            <svg class="signature" viewBox="0 0 240 70" fill="none" stroke="currentColor" stroke-width="0.8" data-draw>
+              <path d="M5,45 Q15,18 30,28 Q45,40 55,22 Q68,5 80,30 Q90,50 105,28 Q120,8 138,32 Q152,52 168,30 Q183,10 200,32 Q214,50 235,30" />
+              <path d="M50,55 L210,55" stroke-dasharray="1 4" stroke-width="0.5" />
+            </svg>
+            <span class="meta">Signature manuscrite — E. M.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔════════════════════════════════════════ GALERIE ══════════════════════════════════╗ -->
+      <section id="galerie" class="galerie section">
+        <header class="section__head section__head--galerie">
+          <span class="section__index">Chapitre II</span>
+          <span class="section__title-meta">Galerie</span>
+          <h2 class="display display--section">
+            <span data-reveal-line>Catalogue</span>
+            <span data-reveal-line><em>raisonné</em></span>
+          </h2>
+          <p class="section__lede" data-reveal>
+            Une sélection d'œuvres récentes, classées par discipline. Chaque pièce est unique,
+            dessinée pour une peau, une seule fois.
+          </p>
+        </header>
+
+        <div class="galerie__filters" data-filters>
+          <button class="filter is-active" data-filter="all">
+            <span class="filter__label">Tout</span>
+            <span class="filter__count">·12</span>
+          </button>
+          <button class="filter" data-filter="fineline">
+            <span class="filter__label">Fine Line</span>
+            <span class="filter__count">·08</span>
+          </button>
+          <button class="filter" data-filter="grand">
+            <span class="filter__label">Grands formats</span>
+            <span class="filter__count">·03</span>
+          </button>
+          <button class="filter" data-filter="details">
+            <span class="filter__label">Détails</span>
+            <span class="filter__count">·01</span>
+          </button>
+        </div>
+
+        <div class="galerie__grid" data-gallery>
+          <figure class="g-item g-item--tall" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Lys fine line — profil et épaule" src="/tattoo-01.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 01</span>
+              <span class="g-item__title">Lilium <em>—</em> épaule</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-item--wide" data-cat="fineline grand">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Cernunnos — pièce de poitrine" src="/tattoo-11.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 02</span>
+              <span class="g-item__title">Cernunnos <em>—</em> poitrine</span>
+              <span class="g-item__cat">Fine Line · Grand format · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Cerisier en fleur — poitrine" src="/tattoo-03.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 03</span>
+              <span class="g-item__title">Cerisier <em>—</em> poitrine</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Liane — bras enroulé" src="/tattoo-09.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 04</span>
+              <span class="g-item__title">Liane <em>—</em> avant-bras</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-item--tall" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Méduses — composition sur cuisse" src="/tattoo-04.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 05</span>
+              <span class="g-item__title">Méduses <em>—</em> cuisse</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-item--wide" data-cat="fineline grand">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Éventail · feel.heal.live · tigre — bras" src="/tattoo-06.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 06</span>
+              <span class="g-item__title">Éventail <em>—</em> bras complet</span>
+              <span class="g-item__cat">Fine Line · Grand format · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item" data-cat="details">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Astre — bracelet de cheville" src="/tattoo-07.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 07</span>
+              <span class="g-item__title">Astre <em>—</em> cheville</span>
+              <span class="g-item__cat">Détail · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Dragon fine line — avant-bras" src="/tattoo-08.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 08</span>
+              <span class="g-item__title">Drago <em>—</em> avant-bras</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-item--tall" data-cat="fineline grand">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Medusa — épaule" src="/tattoo-05.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 09</span>
+              <span class="g-item__title">Medusa <em>—</em> épaule</span>
+              <span class="g-item__cat">Fine Line · Grand format · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Equus — deux chevaux, bras" src="/tattoo-10.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 10</span>
+              <span class="g-item__title">Equus <em>—</em> bras</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Papillons et fleurs — manchette de bras" src="/tattoo-02.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 11</span>
+              <span class="g-item__title">Papillons <em>—</em> bras</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+
+          <figure class="g-item g-item--tall" data-cat="fineline">
+            <div class="g-item__media">
+              <img loading="lazy" alt="Saule pleureur — flanc" src="/tattoo-12.jpg" />
+            </div>
+            <figcaption>
+              <span class="g-item__num">N° 12</span>
+              <span class="g-item__title">Saule <em>—</em> côte</span>
+              <span class="g-item__cat">Fine Line · 2025</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <footer class="galerie__foot">
+          <span class="meta">Affiché 12 / 87 — l'archive complète sur rendez-vous</span>
+          <a class="link link--draw" href="#reservation">Demander un dossier <span aria-hidden="true">→</span></a>
+        </footer>
+      </section>
+
+      <!-- ╔════════════════════════════════════════ PRESTATIONS ═══════════════════════════════╗ -->
+      <section id="prestations" class="prestations section">
+        <header class="section__head">
+          <span class="section__index">Chapitre III</span>
+          <span class="section__title-meta">Prestations</span>
+          <h2 class="display display--section">
+            <span data-reveal-line>Six disciplines.</span>
+            <span data-reveal-line><em>Une seule</em> main.</span>
+          </h2>
+        </header>
+
+        <ol class="prestations__list" data-prestations>
+          <li class="prestation" data-svc="fineline">
+            <div class="prestation__num"><span>01</span></div>
+            <div class="prestation__title">
+              <h3>Tatouage <em>fine&nbsp;line</em></h3>
+              <span class="prestation__tag">Signature</span>
+            </div>
+            <div class="prestation__desc">
+              <p>Le trait, et lui seul. Florales, équines, mythologiques&nbsp;— dessinés à la main, transposés au corps, exécutés au repose-aiguille.</p>
+            </div>
+            <div class="prestation__sketch" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" data-draw>
+                <path d="M20,55 C28,30 44,15 60,30 C72,42 84,18 96,28 C104,35 102,52 92,56" />
+                <circle cx="60" cy="30" r="2" fill="currentColor" stroke="none" />
+                <path d="M55,55 L65,55 M50,60 L70,60" stroke-dasharray="1 3" />
+              </svg>
+            </div>
+            <div class="prestation__price"><span class="meta">À partir de</span><span>180 €</span></div>
+          </li>
+
+          <li class="prestation" data-svc="sourcils">
+            <div class="prestation__num"><span>02</span></div>
+            <div class="prestation__title">
+              <h3>Sourcils <em>poil&nbsp;à&nbsp;poil</em></h3>
+              <span class="prestation__tag">Beauté</span>
+            </div>
+            <div class="prestation__desc">
+              <p>Tracé naturel, brin par brin, dans le respect de l'arc original. Rendu de douze à dix-huit mois, retouche incluse.</p>
+            </div>
+            <div class="prestation__sketch" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" data-draw>
+                <path d="M10,45 C30,30 60,28 110,40" />
+                <path d="M20,42 L24,38 M30,38 L34,33 M40,35 L44,30 M52,33 L56,28 M64,33 L68,29 M76,34 L80,30 M88,36 L92,32 M100,40 L104,36" />
+              </svg>
+            </div>
+            <div class="prestation__price"><span class="meta">À partir de</span><span>320 €</span></div>
+          </li>
+
+          <li class="prestation" data-svc="lips">
+            <div class="prestation__num"><span>03</span></div>
+            <div class="prestation__title">
+              <h3>Candy <em>Lips</em></h3>
+              <span class="prestation__tag">Beauté</span>
+            </div>
+            <div class="prestation__desc">
+              <p>Une teinte saturée, en transparence — pour une bouche réveillée sans rouge. Topographie respectée, dégradé sur le contour.</p>
+            </div>
+            <div class="prestation__sketch" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" data-draw>
+                <path d="M30,40 Q45,28 60,40 Q75,28 90,40 Q90,55 60,52 Q30,55 30,40 Z" />
+                <path d="M55,40 L65,40" stroke-dasharray="1 2" />
+              </svg>
+            </div>
+            <div class="prestation__price"><span class="meta">À partir de</span><span>380 €</span></div>
+          </li>
+
+          <li class="prestation" data-svc="freckles">
+            <div class="prestation__num"><span>04</span></div>
+            <div class="prestation__title">
+              <h3>Taches de <em>rousseur</em></h3>
+              <span class="prestation__tag">Beauté</span>
+            </div>
+            <div class="prestation__desc">
+              <p>De minuscules constellations, posées au gré du visage. L'illusion d'un soleil tenu, douze mois durant.</p>
+            </div>
+            <div class="prestation__sketch" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" data-draw>
+                <circle cx="30" cy="35" r="1.5" fill="currentColor" stroke="none" />
+                <circle cx="42" cy="28" r="1" fill="currentColor" stroke="none" />
+                <circle cx="50" cy="40" r="1.6" fill="currentColor" stroke="none" />
+                <circle cx="63" cy="32" r="1.2" fill="currentColor" stroke="none" />
+                <circle cx="72" cy="42" r="1" fill="currentColor" stroke="none" />
+                <circle cx="80" cy="30" r="1.4" fill="currentColor" stroke="none" />
+                <circle cx="92" cy="38" r="1.1" fill="currentColor" stroke="none" />
+                <circle cx="55" cy="50" r="0.9" fill="currentColor" stroke="none" />
+                <circle cx="38" cy="48" r="1.2" fill="currentColor" stroke="none" />
+                <circle cx="85" cy="50" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <div class="prestation__price"><span class="meta">À partir de</span><span>140 €</span></div>
+          </li>
+
+          <li class="prestation" data-svc="erase">
+            <div class="prestation__num"><span>05</span></div>
+            <div class="prestation__title">
+              <h3>Détatouage <em>laser</em></h3>
+              <span class="prestation__tag">Réparation</span>
+            </div>
+            <div class="prestation__desc">
+              <p>Effacement progressif, séances espacées, suivi photographique. Pour reprendre, alléger ou retirer entièrement.</p>
+            </div>
+            <div class="prestation__sketch" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" data-draw>
+                <path d="M15,40 L105,40" stroke-dasharray="2 4" />
+                <path d="M50,32 Q60,40 70,32" />
+                <path d="M50,48 Q60,40 70,48" stroke-dasharray="0.5 2" opacity="0.4" />
+              </svg>
+            </div>
+            <div class="prestation__price"><span class="meta">À partir de</span><span>90 €</span></div>
+          </li>
+
+          <li class="prestation" data-svc="piercing">
+            <div class="prestation__num"><span>06</span></div>
+            <div class="prestation__title">
+              <h3>Piercing <em>fin</em></h3>
+              <span class="prestation__tag">Bijouterie</span>
+            </div>
+            <div class="prestation__desc">
+              <p>Pose d'or jaune ou blanc 14&nbsp;ct. Oreille, narine, lobe — bijouterie sélectionnée pièce par pièce.</p>
+            </div>
+            <div class="prestation__sketch" aria-hidden="true">
+              <svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="0.7" stroke-linecap="round" data-draw>
+                <circle cx="60" cy="40" r="20" />
+                <circle cx="60" cy="40" r="2.5" fill="currentColor" stroke="none" />
+                <path d="M60,18 L60,62" stroke-dasharray="1 3" opacity="0.5" />
+              </svg>
+            </div>
+            <div class="prestation__price"><span class="meta">À partir de</span><span>60 €</span></div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ╔════════════════════════════════════════ ATMOSPHÈRE — boutique en vidéo ═══════════╗ -->
+      <section class="atmosphere atmosphere--video">
+        <div class="atmosphere__inner">
+          <header class="atmosphere__head">
+            <span class="meta">Intermède — Visite de l'atelier</span>
+            <h2 class="atmosphere__lead">
+              <span data-reveal-line>L'atelier,</span>
+              <span data-reveal-line>en <em>silence.</em></span>
+            </h2>
+          </header>
+
+          <div class="atmosphere__media-wrap">
+            <span class="atmosphere__corner atmosphere__corner--tl"></span>
+            <span class="atmosphere__corner atmosphere__corner--tr"></span>
+            <span class="atmosphere__corner atmosphere__corner--bl"></span>
+            <span class="atmosphere__corner atmosphere__corner--br"></span>
+
+            <figure class="atmosphere__media">
+              <video
+                class="atmosphere__video"
+                src="/boutique.mp4"
+                poster="/tattoo-04.jpg"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                aria-label="Présentation de l'atelier Em Ink, Limoges"
+                data-video
+              ></video>
+              <span class="atmosphere__grain" aria-hidden="true"></span>
+              <div class="atmosphere__veil"></div>
+            </figure>
+
+            <div class="atmosphere__overlay">
+              <span class="atmosphere__index meta">Visite — N° 001</span>
+
+              <blockquote class="atmosphere__quote">
+                <span data-reveal-line>« Une encre,</span>
+                <span data-reveal-line>une <em>aiguille</em>,</span>
+                <span data-reveal-line>la précision</span>
+                <span data-reveal-line>du <em>trait.</em> »</span>
+              </blockquote>
+
+              <cite class="atmosphere__cite">
+                <span class="atmosphere__cite-rule"></span>
+                <span class="meta">Atelier · Em Ink — Limoges</span>
+              </cite>
+            </div>
+
+            <div class="atmosphere__controls">
+              <button class="atmosphere__btn" data-video-toggle aria-label="Lecture / pause">
+                <span class="atmosphere__btn-glyph" data-video-glyph>❚❚</span>
+                <span class="meta" data-video-label>Pause</span>
+              </button>
+              <button class="atmosphere__btn" data-video-sound aria-label="Activer le son">
+                <span class="atmosphere__btn-glyph" data-video-sound-glyph>♪</span>
+                <span class="meta">Son <span data-video-sound-state>off</span></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="atmosphere__strip">
+            <span class="meta">Maison Em Ink</span>
+            <span class="meta meta--dot">·</span>
+            <span class="meta">Vol. I — MMXXVI</span>
+            <span class="meta meta--dot">·</span>
+            <span class="meta">Limoges, 87000</span>
+            <span class="meta meta--dot">·</span>
+            <span class="meta">Visite sur rendez-vous</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ╔════════════════════════════════════════ INFORMATIONS ══════════════════════════════╗ -->
+      <section id="informations" class="informations section">
+        <header class="section__head">
+          <span class="section__index">Chapitre IV</span>
+          <span class="section__title-meta">Informations</span>
+          <h2 class="display display--section">
+            <span data-reveal-line>Conditions</span>
+            <span data-reveal-line><em>de visite</em></span>
+          </h2>
+        </header>
+
+        <div class="informations__grid">
+          <article class="info-card">
+            <span class="info-card__num">i.</span>
+            <h3 class="info-card__title">Adresse</h3>
+            <p class="info-card__body">
+              Maison Em Ink<br />
+              Atelier privé<br />
+              <em>87000 Limoges, France</em>
+            </p>
+            <span class="info-card__foot meta">Adresse exacte communiquée à la confirmation</span>
+          </article>
+
+          <article class="info-card">
+            <span class="info-card__num">ii.</span>
+            <h3 class="info-card__title">Horaires</h3>
+            <p class="info-card__body">
+              Mardi&nbsp;— Vendredi · 10h — 19h<br />
+              Samedi · 10h — 17h<br />
+              <em>Dimanche, lundi · fermé</em>
+            </p>
+            <span class="info-card__foot meta">Sur rendez-vous uniquement</span>
+          </article>
+
+          <article class="info-card">
+            <span class="info-card__num">iii.</span>
+            <h3 class="info-card__title">Consultation</h3>
+            <p class="info-card__body">
+              Premier échange offert<br />
+              Dessin sur-mesure inclus<br />
+              <em>Acompte de 50 € à la réservation</em>
+            </p>
+            <span class="info-card__foot meta">Imputable sur la prestation finale</span>
+          </article>
+
+          <article class="info-card">
+            <span class="info-card__num">iv.</span>
+            <h3 class="info-card__title">Contact</h3>
+            <p class="info-card__body">
+              Threads · <em>@em_ink_tattoo</em><br />
+              Réservation Planity<br />
+              <em>Réponse sous 48&nbsp;h ouvrées</em>
+            </p>
+            <span class="info-card__foot meta">Pas d'envoi de devis par DM</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- ╔════════════════════════════════════════ RÉSERVATION ═══════════════════════════════╗ -->
+      <section id="reservation" class="reservation section">
+        <span class="reservation__index">Chapitre V — Réservation</span>
+
+        <h2 class="reservation__title">
+          <span data-reveal-line><em>Prendre</em></span>
+          <span data-reveal-line>place dans</span>
+          <span data-reveal-line>l'<em>atelier.</em></span>
+        </h2>
+
+        <p class="reservation__lede" data-reveal>
+          La consultation est offerte. Le dessin se prépare à votre rythme,
+          en correspondance ou de vive voix.
+        </p>
+
+        <a
+          class="reservation__cta"
+          href="https://planity.com/em-ink-tatoo-87000-limoges"
+          target="_blank"
+          rel="noopener"
+          data-magnetic
+          data-cursor="Réserver"
+        >
+          <span class="reservation__cta-bracket reservation__cta-bracket--l">[</span>
+          <span class="reservation__cta-text">
+            <span class="reservation__cta-front">Prendre rendez-vous</span>
+            <span class="reservation__cta-back">Sur Planity →</span>
+          </span>
+          <span class="reservation__cta-bracket reservation__cta-bracket--r">]</span>
+        </a>
+
+        <div class="reservation__meta">
+          <span class="meta">Acompte&nbsp;50&nbsp;€</span>
+          <span class="meta meta--dot">·</span>
+          <span class="meta">Annulation&nbsp;72h</span>
+          <span class="meta meta--dot">·</span>
+          <span class="meta">Limoges,&nbsp;87000</span>
+        </div>
+      </section>
+    </main>
+
+    <!-- ╔══════════════════════════════════════════ FOOTER ═════════════════════════════════════╗ -->
+    <footer class="footer">
+      <div class="footer__rule"></div>
+
+      <div class="footer__grid">
+        <div class="footer__col footer__col--name">
+          <span class="footer__big">Em Ink</span>
+          <span class="meta">Maison de tatouage fine line, Limoges</span>
+        </div>
+
+        <div class="footer__col">
+          <span class="meta meta--label">Réseaux</span>
+          <a class="footer__link link--draw" href="https://www.threads.net/@em_ink_tattoo" target="_blank" rel="noopener">@em_ink_tattoo · Threads</a>
+          <a class="footer__link link--draw" href="https://planity.com/em-ink-tatoo-87000-limoges" target="_blank" rel="noopener">Planity · Réservation</a>
+        </div>
+
+        <div class="footer__col">
+          <span class="meta meta--label">Localisation</span>
+          <span class="footer__line">Limoges, 87000</span>
+          <span class="footer__line">Haute-Vienne · France</span>
+          <span class="footer__line meta">45.83° N, 1.26° E</span>
+        </div>
+
+        <div class="footer__col">
+          <span class="meta meta--label">Colophon</span>
+          <span class="footer__line">Composé en Italiana &amp; Cormorant</span>
+          <span class="footer__line">Imprimé en pixels, MMXXVI</span>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span class="meta">© MMXXVI — Maison Em Ink</span>
+        <span class="meta meta--center">Made with patience · Limoges</span>
+        <button class="footer__top" data-scroll-top>
+          <span class="meta">Retour au sommet</span>
+          <span aria-hidden="true">↑</span>
+        </button>
+      </div>
+    </footer>
+
+    <!-- ╔══════════════════════════════════════════ LIGHTBOX ═══════════════════════════════════╗ -->
+    <div class="lightbox" data-lightbox aria-hidden="true">
+      <div class="lightbox__bg"></div>
+      <button class="lightbox__close" data-lightbox-close aria-label="Fermer">
+        <span></span><span></span>
+      </button>
+      <div class="lightbox__stage">
+        <figure class="lightbox__figure">
+          <img alt="" data-lightbox-img />
+          <figcaption>
+            <span class="meta" data-lightbox-num></span>
+            <span class="lightbox__title" data-lightbox-title></span>
+            <span class="meta" data-lightbox-cat></span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="lightbox__nav">
+        <button data-lightbox-prev aria-label="Précédent">←</button>
+        <span class="meta" data-lightbox-counter></span>
+        <button data-lightbox-next aria-label="Suivant">→</button>
+      </div>
+    </div>
+  </body>
+</html>
